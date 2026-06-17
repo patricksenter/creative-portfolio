@@ -12,7 +12,7 @@ export default function Hero() {
           <p className="hero__where">
             Seattle, WA
             <br />
-            Promo · Print · Branding
+            Promo · Design · Branding
           </p>
         </div>
 
