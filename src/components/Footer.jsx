@@ -3,8 +3,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="wrap">
         <span>© {new Date().getFullYear()} Patrick Senter</span>
-        <span className="muted">Black ink / white paper / Seattle WA</span>
-        <span className="muted">Built loud</span>
+        <span className="muted">Seattle, WA</span>
       </div>
     </footer>
   )
